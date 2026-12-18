@@ -1,0 +1,6 @@
+work/
+android/build/
+*.apk
+*.idsig
+*.keystore
+__pycache__/
